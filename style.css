@@ -1,0 +1,56 @@
+.guess-game-img{
+    width: 100%;
+}
+.game-description{
+    font-family: "Roboto";
+    font-weight: bold;
+    font-size: 24px;
+    color: #323f4b;
+    margin-top: 20px;
+}
+.arrow-img{
+    height: 50px;
+    width: 50px;
+}
+.guess-heading {
+    font-family: "Roboto";
+    font-weight: bold;
+    color: white;
+    font-size: 34px;
+}
+.bg-container{
+    background-color: #246db6;
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+.guess-number-image {
+    width: 50px;
+}
+
+.user-input {
+    width: fit-content;
+    font-family: "Roboto";
+    font-weight: 500;
+    font-size: 30px;
+    color: #1f2933;
+    padding: 10px;
+    text-align: center;
+    border-radius: 15px;
+    border-width: 4px;
+    border-color: black;
+}
+
+.game-result {
+    font-family: "Roboto";
+    font-weight: bold;
+    font-size: 24px;
+    color: #ffffff;
+    
+}
+
+.check-guess {
+    border-radius: 5px;
+    padding: 10px;
+    margin: 20px;
+    width: 170px;
+}
